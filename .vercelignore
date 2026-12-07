@@ -1,0 +1,11 @@
+# Deploy only the application source and build configuration.
+**
+!src/
+!src/**
+!public/
+!public/**
+!index.html
+!package.json
+!package-lock.json
+!vite.config.js
+!vercel.json

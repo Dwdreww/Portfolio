@@ -1,7 +1,7 @@
 const asset = (fileName) => `${import.meta.env.BASE_URL}${fileName}`;
 
 export const EMAIL = "andrewvalenzuela082@gmail.com";
-export const PROFILE_IMAGE = asset("drew.JPEG");
+export const PROFILE_IMAGE = asset("portrait.webp");
 export const FORMAL_PROFILE_IMAGE = asset("profile-headshot.png");
 
 export const socialLinks = {
@@ -31,7 +31,8 @@ export const projects = [
     categories: ["Full-Stack", "AI / ML", "Computer Vision"],
     role: "Full-stack developer",
     stack: ["HTML", "CSS", "JavaScript", "Python", "Flask", "PyTorch", "OpenCV", "YOLOv8", "EfficientNet"],
-    screenshot: asset("project-agri-vision.png"),
+    screenshot: asset("project-agri-vision.webp"),
+    screenshotSmall: asset("project-agri-vision-800.webp"),
     demoUrl: "https://agri-vision-eosin.vercel.app/",
     repoUrl: "https://github.com/Dwdreww/Agri-Vision",
     featured: true,
@@ -47,7 +48,8 @@ export const projects = [
     categories: ["Full-Stack", "UI / UX"],
     role: "Frontend and workflow builder",
     stack: ["React", "TypeScript", "Firebase", "Firestore", "Tailwind CSS", "Vite", "Vercel"],
-    screenshot: asset("project-abot-kamay.png"),
+    screenshot: asset("project-abot-kamay.webp"),
+    screenshotSmall: asset("project-abot-kamay-800.webp"),
     demoUrl: "https://abot-kamay.vercel.app/",
     repoUrl: "https://github.com/Dwdreww/Abot-Kamay",
     featured: true,
@@ -63,7 +65,8 @@ export const projects = [
     categories: ["Full-Stack", "AI / ML", "NLP / BERT"],
     role: "ML interface developer",
     stack: ["HTML", "CSS", "JavaScript", "Python", "Flask", "BERT", "EasyOCR", "Transformers"],
-    screenshot: asset("project-chunky.png"),
+    screenshot: asset("project-chunky.webp"),
+    screenshotSmall: asset("project-chunky-800.webp"),
     demoUrl: "https://dwdreww.github.io/Latest-Chunky-Model/",
     repoUrl: "https://github.com/Dwdreww/Latest-Chunky-Model",
     featured: true,
@@ -79,7 +82,8 @@ export const projects = [
     categories: ["Frontend", "UI / UX"],
     role: "Frontend developer",
     stack: ["HTML", "CSS", "JavaScript", "LocalStorage", "Font Awesome", "GitHub Pages"],
-    screenshot: asset("project-pawmatch.png"),
+    screenshot: asset("project-pawmatch.webp"),
+    screenshotSmall: asset("project-pawmatch-800.webp"),
     demoUrl: "https://dwdreww.github.io/app-test/",
     repoUrl: "https://github.com/Dwdreww/app-test",
     featured: false,
@@ -94,7 +98,7 @@ export const designWorks = [
     summary:
       "A Figma prototype focused on bold product presentation, mobile-first layout, and a clean app-style user flow.",
     tools: ["Figma", "Mobile UI", "Landing Page", "Prototype"],
-    image: asset("Nikeapp.png"),
+    image: asset("nike-prototype.webp"),
     link: "https://www.figma.com/proto/QFTwsuhr07SvXdR89p4BaO/NIKE-APP-LANDING-PAGE?node-id=102-11&p=f&t=JZUe3lFT5r4nuN8d-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=102%3A11",
   },
 ];
