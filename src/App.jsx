@@ -16,7 +16,7 @@ function Action({ to, href, children, secondary = false, ...props }) {
   return to ? <Link to={to} className={className} {...props}>{children}<Arrow /></Link> : <a href={href} className={className} {...props}>{children}<Arrow /></a>;
 }
 function Outside({ href, children, className = 'link' }) { return <a className={className} href={href} target="_blank" rel="noreferrer">{children}<Arrow /></a>; }
-function Availability() { return <span className="availability"><span aria-hidden="true" />Open to opportunities</span>; }
+function Availability() { return <span className="availability">Open for hire</span>; }
 function CopyEmail() {
   const [status, setStatus] = useState('');
   const timer = useRef();
